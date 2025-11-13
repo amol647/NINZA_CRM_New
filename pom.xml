@@ -84,7 +84,7 @@
 						<version>3.5.4</version>
 						<configuration>
 							<suiteXmlFiles>
-								<suiteXmlFile>Group_RegressionExecutionSuite.xml</suiteXmlFile>
+								<suiteXmlFile>Group_RegresionExecutionSuite.xml</suiteXmlFile>
 							</suiteXmlFiles>
 						</configuration>
 					</plugin>
