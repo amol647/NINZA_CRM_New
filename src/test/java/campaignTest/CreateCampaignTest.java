@@ -60,7 +60,7 @@ class CreateCampaignTest extends BaseClass{
 
 	}
 
-	@Test (groups="systemTest")
+	@Test (groups="regression")
 	public void createCampaignWithStatusTest() throws Exception {
 
 		// Read test script data from excel file
@@ -90,6 +90,8 @@ class CreateCampaignTest extends BaseClass{
 		Assert.assertTrue(msg.contains("Successfully Added"), "Toast Msg Verifiction Succeded");
 		
 		homepage.getCloseToastMsg().click();
+		
+		System.out.println("Regression Test Case");
 
 	}
 
